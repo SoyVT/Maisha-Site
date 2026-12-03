@@ -1,0 +1,13 @@
+/* CATÁLOGO DE NATAL — fotografias originais */
+.product-card { background: var(--white); border: 1px solid var(--line); }
+.product-image { height: 310px; background: #eee4d6; display:block; overflow:hidden; }
+.product-image img { width:100%; height:100%; display:block; object-fit:cover; }
+.product-info { padding:18px 18px 22px; }
+.product-info .product-category { color:var(--olive); font-size:9px; letter-spacing:.16em; font-weight:600; margin:0 0 10px; }
+.product-info h3 { min-height:2.3em; }
+.product-info p:not(.product-category) { min-height:3.5em; line-height:1.65; }
+.product-price { display:block; color:#8e3430; font-size:18px; margin:14px 0 17px; }
+.product-order { display:inline-block; background:var(--forest); color:var(--white); border:0; padding:12px 14px; letter-spacing:.08em; }
+.product-order:hover { background:var(--olive); color:var(--white); }
+@media (max-width:760px) { .product-image { height:220px; } .product-info { padding:14px 12px 18px; } }
+@media (max-width:420px) { .product-image { height:175px; } .product-info h3 { font-size:17px; } }

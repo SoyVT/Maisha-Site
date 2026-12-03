@@ -1,33 +1,33 @@
-// PERSONALIZE A MAISHA AQUI:
-// Digite o WhatsApp com código do país + DDD + número, somente números.
-// Exemplo: "5511999999999". Não coloque +, espaços ou traços.
+// Catálogo de Natal 2026 — fotos originais do catálogo Maisha.
 const WHATSAPP_NUMBER = "5511940802134";
 
 const products = [
-  { name: "Vela artesanal", category: "velas", description: "Um convite para desacelerar.", shape: "candle", tone: 1 },
-  { name: "Sabonete artesanal", category: "sabonetes", description: "Cuidado delicado para a rotina.", shape: "soap", tone: 2 },
-  { name: "Aromatizador", category: "aromatizadores", description: "Aconchego em cada ambiente.", shape: "diffuser", tone: 3 },
-  { name: "Vela especial", category: "velas", description: "Luz suave para seus momentos.", shape: "candle", tone: 4 },
-  { name: "Sabonete botânico", category: "sabonetes", description: "Um pequeno ritual de cuidado.", shape: "soap", tone: 5 },
-  { name: "Aroma para casa", category: "aromatizadores", description: "Uma assinatura para o seu espaço.", shape: "diffuser", tone: 6 }
+  { name:"Vela em xícara pequena · 80 ml", category:"velas", price:"R$ 29,90", image:"assets/vela-xicaras-1.jpg", description:"Vela artesanal em xícara." },
+  { name:"Vela em xícara média · 150 ml", category:"velas", price:"R$ 54,90", image:"assets/vela-xicaras-2.jpg", description:"Vela artesanal em xícara." },
+  { name:"Vela em xícara grande · 350 ml", category:"velas", price:"R$ 79,90", image:"assets/vela-xicaras-3.jpg", description:"Vela artesanal em xícara." },
+  { name:"Combo com as três xícaras", category:"velas", price:"R$ 149,90", image:"assets/vela-xicaras-1.jpg", description:"Uma vela de cada tamanho." },
+  { name:"Árvore de Natal no pote", category:"velas", price:"R$ 54,90", image:"assets/vela-pinheiro-pote.jpg", description:"Dois pinheirinhos de cera em pote de vidro com tampa de madeira e laço vermelho." },
+  { name:"Pinheiros avulsos", category:"velas", price:"Sob consulta", image:"assets/vela-pinheiros.jpg", description:"Velas de cera em formato de pinheiro." },
+  { name:"Sabonete Floco de Neve", category:"sabonetes", price:"R$ 18,00", image:"assets/sabonete-floco-neve.jpg", description:"Avulso na caixinha · Atacado a partir de 10 unidades: R$ 16,00/un." },
+  { name:"Sabonete Bonequinho", category:"sabonetes", price:"R$ 18,00", image:"assets/sabonete-bonequinho.jpg", description:"Avulso na caixinha · Atacado a partir de 10 unidades: R$ 16,00/un." },
+  { name:"Sabonete Árvore de Natal", category:"sabonetes", price:"R$ 18,00", image:"assets/sabonete-arvore.jpg", description:"Avulso na caixinha · Atacado a partir de 10 unidades: R$ 16,00/un." }
 ];
 
 const grid = document.querySelector("#product-grid");
 function whatsappLink(message) {
-  if (!WHATSAPP_NUMBER) return "https://wa.me/?text=" + encodeURIComponent(message + " — configure o número no arquivo script.js");
   return "https://wa.me/" + WHATSAPP_NUMBER + "?text=" + encodeURIComponent(message);
 }
 function renderProducts(filter = "todos") {
   const visible = products.filter(p => filter === "todos" || p.category === filter);
   grid.innerHTML = visible.map(p => `
     <article class="product-card">
-      <div class="product-image tone-${p.tone}">
-        <div class="product-shape shape-${p.shape}">${p.shape === "candle" ? "maisha" : ""}</div>
-      </div>
+      <div class="product-image"><img src="${p.image}" alt="${p.name}" loading="lazy"></div>
       <div class="product-info">
+        <p class="product-category">${p.category === "velas" ? "VELAS ARTESANAIS" : "SABONETES ARTESANAIS"}</p>
         <h3>${p.name}</h3>
         <p>${p.description}</p>
-        <a class="product-order" target="_blank" rel="noopener" href="${whatsappLink("Olá! Gostaria de saber mais sobre " + p.name + ".")}">Consultar pelo WhatsApp ↗</a>
+        <strong class="product-price">${p.price}</strong>
+        <a class="product-order" target="_blank" rel="noopener" href="${whatsappLink("Olá! Quero fazer um pedido da Maisha: " + p.name + " — " + p.price + ".")}">Pedir pelo WhatsApp ↗</a>
       </div>
     </article>`).join("");
 }
@@ -36,7 +36,7 @@ document.querySelectorAll(".filter").forEach(button => button.addEventListener("
   button.classList.add("active");
   renderProducts(button.dataset.filter);
 }));
-document.querySelectorAll(".whatsapp-main").forEach(a => a.href = whatsappLink("Olá! Conheci a Maisha pelo site e gostaria de saber mais sobre os produtos."));
+document.querySelectorAll(".whatsapp-main").forEach(a => a.href = whatsappLink("Olá! Conheci a coleção de Natal da Maisha pelo site e gostaria de fazer um pedido."));
 document.querySelector("#year").textContent = new Date().getFullYear();
 const menu = document.querySelector(".menu-toggle");
 menu.addEventListener("click", () => {
