@@ -2,15 +2,15 @@
 const WHATSAPP_NUMBER = "5511940802134";
 
 const products = [
-  { name:"Vela em xícara pequena · 80 ml", category:"velas", price:"R$ 29,90", image:"assets/vela-xicaras-1.jpg", description:"Vela artesanal em xícara." },
-  { name:"Vela em xícara média · 150 ml", category:"velas", price:"R$ 54,90", image:"assets/vela-xicaras-2.jpg", description:"Vela artesanal em xícara." },
-  { name:"Vela em xícara grande · 350 ml", category:"velas", price:"R$ 79,90", image:"assets/vela-xicaras-3.jpg", description:"Vela artesanal em xícara." },
-  { name:"Combo com as três xícaras", category:"velas", price:"R$ 149,90", image:"assets/vela-xicaras-1.jpg", description:"Uma vela de cada tamanho." },
-  { name:"Árvore de Natal no pote", category:"velas", price:"R$ 54,90", image:"assets/vela-pinheiro-pote.jpg", description:"Dois pinheirinhos de cera em pote de vidro com tampa de madeira e laço vermelho." },
-  { name:"Pinheiros avulsos", category:"velas", price:"Sob consulta", image:"assets/vela-pinheiros.jpg", description:"Velas de cera em formato de pinheiro." },
-  { name:"Sabonete Floco de Neve", category:"sabonetes", price:"R$ 18,00", image:"assets/sabonete-floco-neve.jpg", description:"Avulso na caixinha · Atacado a partir de 10 unidades: R$ 16,00/un." },
-  { name:"Sabonete Bonequinho", category:"sabonetes", price:"R$ 18,00", image:"assets/sabonete-bonequinho.jpg", description:"Avulso na caixinha · Atacado a partir de 10 unidades: R$ 16,00/un." },
-  { name:"Sabonete Árvore de Natal", category:"sabonetes", price:"R$ 18,00", image:"assets/sabonete-arvore.jpg", description:"Avulso na caixinha · Atacado a partir de 10 unidades: R$ 16,00/un." }
+  { name:"Vela em xícara pequena · 80 ml", category:"velas", price:"R$ 29,90", image:"vela-xicaras-1.jpg", description:"Vela artesanal em xícara." },
+  { name:"Vela em xícara média · 150 ml", category:"velas", price:"R$ 54,90", image:"vela-xicaras-2.jpg", description:"Vela artesanal em xícara." },
+  { name:"Vela em xícara grande · 350 ml", category:"velas", price:"R$ 79,90", image:"vela-xicaras-3.jpg", description:"Vela artesanal em xícara." },
+  { name:"Combo com as três xícaras", category:"velas", price:"R$ 149,90", image:"vela-xicaras-1.jpg", description:"Uma vela de cada tamanho." },
+  { name:"Árvore de Natal no pote", category:"velas", price:"R$ 54,90", image:"vela-pinheiro-pote.jpg", description:"Dois pinheirinhos de cera em pote de vidro com tampa de madeira e laço vermelho." },
+  { name:"Pinheiros avulsos", category:"velas", price:"Sob consulta", image:"vela-pinheiros.jpg", description:"Velas de cera em formato de pinheiro." },
+  { name:"Sabonete Floco de Neve", category:"sabonetes", price:"R$ 18,00", image:"sabonete-floco-neve.jpg", description:"Avulso na caixinha · Atacado a partir de 10 unidades: R$ 16,00/un." },
+  { name:"Sabonete Bonequinho", category:"sabonetes", price:"R$ 18,00", image:"sabonete-bonequinho.jpg", description:"Avulso na caixinha · Atacado a partir de 10 unidades: R$ 16,00/un." },
+  { name:"Sabonete Árvore de Natal", category:"sabonetes", price:"R$ 18,00", image:"sabonete-arvore.jpg", description:"Avulso na caixinha · Atacado a partir de 10 unidades: R$ 16,00/un." }
 ];
 
 const grid = document.querySelector("#product-grid");
